@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "2D Topology Optimization & Parametric Sensitivity Sandbox (Python / SciPy)"
+message: "If you use this implementation, please cite this repository alongside the foundational SIMP references listed in README.md."
+type: software
+authors:
+  - given-names: Hoodean
+    family-names: Malekzadeh
+    orcid: "https://orcid.org/0000-0001-6873-640X"
+    affiliation: "International Institute of Earthquake Engineering and Seismology (IIEES)"
+repository-code: "https://github.com/HoodeanM/topology-optimization-fem-python"
+license: MIT
+version: "1.0.0"
+date-released: "2026-11-26"
+keywords:
+  - topology-optimization
+  - finite-element-method
+  - computational-mechanics
+  - sensitivity-analysis
+  - python
