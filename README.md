@@ -26,7 +26,13 @@ Analytical sensitivities $\frac{\partial c}{\partial x_e} = -p (E_0 - E_{\min}) 
 
 ## Quick Start
 
-```bash
+```python
+from simp_topopt import TopOptConfig, run_simp
+
+cfg = TopOptConfig(nelx=80, nely=40, volfrac=0.40, penal=3.0, rmin=2.0, problem="mbb")
+res = run_simp(cfg, verbose=True)
+print(f"Converged in {res.iterations} iterations | Final compliance: {res.compliance_history[-1]:.2f}")
+```
 from simp_topopt import TopOptConfig, run_simp
 
 cfg = TopOptConfig(nelx=80, nely=40, volfrac=0.40, penal=3.0, rmin=2.0, problem="mbb")
